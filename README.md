@@ -43,3 +43,13 @@ This template creates a complete ECS infrastructure including:
 - Container health check endpoint: /health on port 8080
 - ECS Exec is enabled for debugging running tasks
 - Deployment circuit breaker is enabled for automatic rollback on failures
+
+## Screenshots
+
+<img width="1920" height="1080" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/0ff1b65c-74bf-43db-af7d-79f19db9a852" />
+<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/21ba3b12-0ab2-4514-8b2e-85e9c36f103a" />
+<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/44665439-bed7-4ba7-8018-f1019746b19c" />
+<img width="1920" height="1080" alt="Screenshot (64)" src="https://github.com/user-attachments/assets/21c12fe4-a066-45f2-bb6b-e4799a772e4c" />
+<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/55af9aec-c051-48a1-89d7-953bf7798bec" />
+
+
